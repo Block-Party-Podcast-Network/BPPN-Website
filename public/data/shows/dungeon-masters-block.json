@@ -9,9 +9,18 @@
     "podbean": "https://dungeonmasterblock.podbean.com/"
   },
   "resolvedFeedUrl": "https://feed.podbean.com/dungeonmasterblock/feed.xml",
-  "lastFetchedAt": "2026-11-20T03:57:46.896Z",
+  "lastFetchedAt": "2026-12-02T04:23:51.132Z",
   "lastFetchOk": true,
   "episodes": [
+    {
+      "id": "dungeonmasterblock.podbean.com/d6280d27-761a-346b-81f5-6a55f762ef79",
+      "title": "341: Stay Real Classy Monsters",
+      "pubDate": "2026-12-02T02:03:27.000Z",
+      "durationSeconds": 2798,
+      "audioUrl": "https://mcdn.podbean.com/mf/web/yj6ri8ib9yjqihif/DMB341-Final.mp3",
+      "audioType": "audio/mpeg",
+      "description": "DMs Neal and Derrick sit down and discuss what the Discord has wrought once again, and talk about how to add monstrous races to our games and tables. Design Workshop: Races by James Introcaso Patreon @DMs_Block Discord Facebook Stitcher iTunes dungeonmasterblock@gmail.com Knocke…"
+    },
     {
       "id": "dungeonmasterblock.podbean.com/ba6632ce-c1bd-3058-9fb7-acc0eca6bd3f",
       "title": "DM-Nastics: Contemporary Cryptids",
