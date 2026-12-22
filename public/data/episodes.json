@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T04:23:51.132Z",
+  "generatedAt": "2026-12-22T03:53:56.821Z",
   "shows": [
     {
       "slug": "dungeon-masters-block",
@@ -12,7 +12,7 @@
         "podbean": "https://dungeonmasterblock.podbean.com/"
       },
       "resolvedFeedUrl": "https://feed.podbean.com/dungeonmasterblock/feed.xml",
-      "lastFetchedAt": "2026-12-02T04:23:51.132Z",
+      "lastFetchedAt": "2026-12-22T03:53:56.821Z",
       "lastFetchOk": true,
       "episodes": [
         {
@@ -118,7 +118,7 @@
         "spotify": "https://open.spotify.com/show/5U3jHHiHsnFQ3bW8EEZmBU"
       },
       "resolvedFeedUrl": "https://rss.libsyn.com/shows/136829/destinations/848429.xml",
-      "lastFetchedAt": "2026-12-02T04:23:51.132Z",
+      "lastFetchedAt": "2026-12-22T03:53:56.821Z",
       "lastFetchOk": true,
       "episodes": [
         {
@@ -223,7 +223,7 @@
         "apple": "https://podcasts.apple.com/us/podcast/the-badventure-club/id1683253562"
       },
       "resolvedFeedUrl": "https://anchor.fm/s/dea6f4d0/podcast/rss",
-      "lastFetchedAt": "2026-12-02T04:23:51.132Z",
+      "lastFetchedAt": "2026-12-22T03:53:56.821Z",
       "lastFetchOk": true,
       "episodes": [
         {
@@ -330,9 +330,18 @@
         "podbean": "https://dungeonsdragonsdaughters.podbean.com/"
       },
       "resolvedFeedUrl": "https://feed.podbean.com/dungeonsdragonsdaughters/feed.xml",
-      "lastFetchedAt": "2026-12-02T04:23:51.132Z",
+      "lastFetchedAt": "2026-12-22T03:53:56.821Z",
       "lastFetchOk": true,
       "episodes": [
+        {
+          "id": "dungeonsdragonsdaughters.podbean.com/f6d4f8cc-3efe-33ed-944d-e6996df69fa3",
+          "title": "100. DDD The Wild Beyond the Witchlight, Session 30",
+          "pubDate": "2026-12-22T03:44:38.000Z",
+          "durationSeconds": 4957,
+          "audioUrl": "https://mcdn.podbean.com/mf/web/wzfpe82rh7m4vm22/DDD_Episode_100_podbeana06m6.mp3",
+          "audioType": "audio/mpeg",
+          "description": "Our 100th regular campaign episode! The Breakfast Dudes get the entire gang back together before heading off to the Palace of Heart’s Desire where they hope to find Zybilna and figure out who’s working together, who’s fighting each other, and how can they make everything right a…"
+        },
         {
           "id": "dungeonsdragonsdaughters.podbean.com/94aef8cd-dabc-3432-88ef-5b8260af67e8",
           "title": "99. DDD The Wild Beyond the Witchlight, Session 29",
@@ -413,18 +422,9 @@
           "audioUrl": "https://mcdn.podbean.com/mf/web/hdi7efftfdqktpsg/DDD_Episode_91_podbeanbu82n.mp3",
           "audioType": "audio/mpeg",
           "description": "TBD makes their way out of Thither and towards Yon. But before they leave Thither completely behind they run into another resident that seems to have a case of mistaken identity. Eventually the group does make it to Yon, with Squirt’s help through the mountains. Here they are in…"
-        },
-        {
-          "id": "dungeonsdragonsdaughters.podbean.com/5123c746-e8f7-315f-b455-c3e5e7c0d604",
-          "title": "90. DDD The Wild Beyond the Witchlight, Session 20",
-          "pubDate": "2025-10-26T21:14:33.000Z",
-          "durationSeconds": 6272,
-          "audioUrl": "https://mcdn.podbean.com/mf/web/giu7hcm7ys3x7jz8/DDD_Episode_90_podbean6ce73.mp3",
-          "audioType": "audio/mpeg",
-          "description": "The breakfast dudes have to deal with Skabatha the hag’s really angry garden! But it’s not like a vegetable garden, and Pinky really has to show off her spells for the group to get through it. The group figures out where they want to go next, and Tude adopts a new coping mechani…"
         }
       ],
-      "episodeCount": 112
+      "episodeCount": 113
     },
     {
       "slug": "knocked-prone",
@@ -437,7 +437,7 @@
         "website": "https://www.knockedprone.com/"
       },
       "resolvedFeedUrl": "https://rss.buzzsprout.com/2201541.rss",
-      "lastFetchedAt": "2026-12-02T04:23:51.132Z",
+      "lastFetchedAt": "2026-12-22T03:53:56.821Z",
       "lastFetchOk": true,
       "episodes": [
         {
@@ -543,7 +543,7 @@
         "linktree": "https://linktr.ee/HN2DM"
       },
       "resolvedFeedUrl": "https://anchor.fm/s/f7870bac/podcast/rss",
-      "lastFetchedAt": "2026-12-02T04:23:51.132Z",
+      "lastFetchedAt": "2026-12-22T03:53:56.821Z",
       "lastFetchOk": true,
       "episodes": [
         {

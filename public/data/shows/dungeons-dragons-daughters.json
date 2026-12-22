@@ -9,9 +9,18 @@
     "podbean": "https://dungeonsdragonsdaughters.podbean.com/"
   },
   "resolvedFeedUrl": "https://feed.podbean.com/dungeonsdragonsdaughters/feed.xml",
-  "lastFetchedAt": "2026-12-02T04:23:51.132Z",
+  "lastFetchedAt": "2026-12-22T03:53:56.821Z",
   "lastFetchOk": true,
   "episodes": [
+    {
+      "id": "dungeonsdragonsdaughters.podbean.com/f6d4f8cc-3efe-33ed-944d-e6996df69fa3",
+      "title": "100. DDD The Wild Beyond the Witchlight, Session 30",
+      "pubDate": "2026-12-22T03:44:38.000Z",
+      "durationSeconds": 4957,
+      "audioUrl": "https://mcdn.podbean.com/mf/web/wzfpe82rh7m4vm22/DDD_Episode_100_podbeana06m6.mp3",
+      "audioType": "audio/mpeg",
+      "description": "Our 100th regular campaign episode! The Breakfast Dudes get the entire gang back together before heading off to the Palace of Heart’s Desire where they hope to find Zybilna and figure out who’s working together, who’s fighting each other, and how can they make everything right a…"
+    },
     {
       "id": "dungeonsdragonsdaughters.podbean.com/94aef8cd-dabc-3432-88ef-5b8260af67e8",
       "title": "99. DDD The Wild Beyond the Witchlight, Session 29",
