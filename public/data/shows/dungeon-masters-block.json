@@ -9,9 +9,18 @@
     "podbean": "https://dungeonmasterblock.podbean.com/"
   },
   "resolvedFeedUrl": "https://feed.podbean.com/dungeonmasterblock/feed.xml",
-  "lastFetchedAt": "2026-12-22T03:53:56.821Z",
+  "lastFetchedAt": "2026-12-26T12:55:41.286Z",
   "lastFetchOk": true,
   "episodes": [
+    {
+      "id": "dungeonmasterblock.podbean.com/3a3d5ec9-32cc-3cfe-9d63-15c265e2f746",
+      "title": "DM-Nastics: The Woods Go Silent",
+      "pubDate": "2026-12-26T08:44:51.000Z",
+      "durationSeconds": 5762,
+      "audioUrl": "https://mcdn.podbean.com/mf/web/y3quariba5zydswr/DMN125AP-Final.mp3",
+      "audioType": "audio/mpeg",
+      "description": "Welcome back to DM-Nastics - the gym for Dungeon Masters to work out their minds! Content: Riverdance tries to die in this one! Supplement: Cults, Cryptids, & Conspiracies Twitter: @DMs_Block DM Neal's @joatmoniac DM Jess' @parqx BlueSky: @dmsblock.bsky.social Discord: https://b…"
+    },
     {
       "id": "dungeonmasterblock.podbean.com/d6280d27-761a-346b-81f5-6a55f762ef79",
       "title": "341: Stay Real Classy Monsters",
